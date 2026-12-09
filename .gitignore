@@ -1,0 +1,21 @@
+# Keep runtime state and metadata out of the distribution.
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+node_modules/
+*.bak*
+*.log
+*.db*
+*.sqlite*
+*.jsonl
+*.zip
+plugin-data/
+workspace/
+_analytics/
+_ideas/
+_channel/
+.yt_studio_profile/

@@ -1,0 +1,16 @@
+name: genie-studio
+label: Genie Studio
+version: 0.1.0
+manifest_version: 2
+api_version: 1
+kind: standalone
+description: Estúdio local para pesquisa, ideias, thumbnails e análise de canais de YouTube no Hermes Desktop.
+provides_tools: []
+provides_hooks: []
+python_dependencies:
+  - "filelock>=3.12,<4"
+  - "Pillow>=10,<13"
+  - "numpy>=1.26,<3"
+  - "PyYAML>=6,<7"
+  - "requests>=2.32,<3"
+  - "yt-dlp>=2025.1,<2028"
